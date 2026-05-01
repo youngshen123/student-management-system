@@ -1,0 +1,11 @@
+data.csv
+*.csv
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+venv/
+.venv/
+__pycache__/
+*.csv
+.ipynb_checkpoints/
